@@ -1,5 +1,6 @@
 # Introduction
 **Advanced World Airliners Set** is a NewGRF for [OpenTTD](http://www.openttd.org), which adds various World Aircrafts.
+AWAS seeks a multinational, collaborative development team and welcomes developers and graphic designers with diverse development capabilities from around the world.
 
 # Contributors
 ## Code
